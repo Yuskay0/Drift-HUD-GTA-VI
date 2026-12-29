@@ -1490,7 +1490,7 @@ private:
 
         // HEADER + TAB BAR
         {
-            DrawPlainText(MakeLayout(L"HORIZON DRIFT v1.0   //   INTERACTIVE TELEMETRY HUB", fmtStKicker_.Get(), false, 460.0f, 18.0f).Get(),
+            DrawPlainText(MakeLayout(L"DRIFT HUD v1.0   //   TELEMETRY & SETTINGS", fmtStKicker_.Get(), false, 460.0f, 18.0f).Get(),
                           innerL, 27.0f, pal.accentMain, alpha);
             DrawShearedText(MakeLayout(L"DRIFT HUB & GARAGE SETTINGS", fmtStTitle_.Get(), false, 460.0f, 32.0f).Get(),
                             innerL, 44.0f, 60.0f, pal.textWhite, alpha, rootXf, -7.5f, false);
@@ -1549,7 +1549,7 @@ private:
                 DrawPlainText(MakeLayout(L"CLICK ANY TAB OR CONTROL   \u2022   KEYS 1-4 SWITCH TABS   \u2022   F2 / ESC CLOSE",
                                          fmtStFooter_.Get(), false, 580.0f, 20.0f).Get(), innerL, 534.0f, pal.textMuted, alpha * 0.90f);
             }
-            auto fRight = MakeLayout(L"HORIZON DRIFT v1.0   \u2022   YUSKAY0", fmtStFooter_.Get(), false, 240.0f, 20.0f);
+            auto fRight = MakeLayout(L"DRIFT HUD v1.0   \u2022   YUSKAY0", fmtStFooter_.Get(), false, 240.0f, 20.0f);
             DrawPlainText(fRight.Get(), innerR - MeasureLayoutWidth(fRight.Get()), 534.0f, pal.accentMain, alpha * 0.85f);
         }
     }
@@ -1842,7 +1842,7 @@ private:
             DrawTileBox(rx, 132.0f, halfW, 72.0f, false, pal, alpha);
             DrawPlainText(MakeLayout(L"VISUAL THEME (INSTANT PREVIEW)", fmtStCardLabel_.Get(), false, 360.0f, 18.0f).Get(), rx + 16.0f, 142.0f, pal.textMuted, alpha);
             float bw = (halfW - 44.0f) / 3.0f;
-            DrawButton(rx + 16.0f,             164.0f, bw, 30.0f, L"FH6 GOLD", HubBtnId::ThemeGold,    ui, pal, alpha, cfg.theme == HudTheme::FH6Gold,    false, outHits, fmtStSub_.Get());
+            DrawButton(rx + 16.0f,             164.0f, bw, 30.0f, L"GOLD",     HubBtnId::ThemeGold,    ui, pal, alpha, cfg.theme == HudTheme::FH6Gold,    false, outHits, fmtStSub_.Get());
             DrawButton(rx + 22.0f + bw,        164.0f, bw, 30.0f, L"CRIMSON",  HubBtnId::ThemeCrimson, ui, pal, alpha, cfg.theme == HudTheme::FH6Crimson, false, outHits, fmtStSub_.Get());
             DrawButton(rx + 28.0f + bw * 2.0f, 164.0f, bw, 30.0f, L"CLEAN",    HubBtnId::ThemeClean,   ui, pal, alpha, cfg.theme == HudTheme::FH6Clean,   false, outHits, fmtStSub_.Get());
         }
@@ -1858,7 +1858,7 @@ private:
         {
             float rx = innerL + halfW + colGap;
             DrawTileBox(rx, 216.0f, halfW, 72.0f, false, pal, alpha);
-            DrawPlainText(MakeLayout(L"FORZA GLASS CHIMES AUDIO", fmtStCardLabel_.Get(), false, 320.0f, 18.0f).Get(), rx + 16.0f, 226.0f, pal.textMuted, alpha);
+            DrawPlainText(MakeLayout(L"GLASS CHIMES AUDIO", fmtStCardLabel_.Get(), false, 320.0f, 18.0f).Get(), rx + 16.0f, 226.0f, pal.textMuted, alpha);
             DrawButton(rx + 16.0f, 248.0f, 76.0f, 30.0f, cfg.soundEnabled ? L"SFX: ON" : L"SFX: OFF",
                        HubBtnId::ToggleSound, ui, pal, alpha, cfg.soundEnabled, false, outHits, fmtStSub_.Get());
             DrawButton(rx + 102.0f, 248.0f, 34.0f, 30.0f, L"\u2212", HubBtnId::VolDown, ui, pal, alpha, false, false, outHits);

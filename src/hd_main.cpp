@@ -809,13 +809,13 @@ void ScriptMain() {
 
 DWORD WINAPI LoaderThreadProc(LPVOID) {
     g_modDir      = GetModuleDirectory(g_selfMod);
-    g_tomlPath    = g_modDir + L"\\horizon_drift.toml";
-    g_logPath     = g_modDir + L"\\horizon_drift.log";
-    g_recordsPath = g_modDir + L"\\horizon_drift_records.ini";
+    g_tomlPath    = g_modDir + L"\\drift_hud.toml";
+    g_logPath     = g_modDir + L"\\drift_hud.log";
+    g_recordsPath = g_modDir + L"\\drift_hud_records.ini";
 
     g_cfg.LoadFrom(g_tomlPath);
     g_log.Open(g_logPath, g_cfg.debugLog);
-    g_log.Printf("Horizon Drift v1.0 starting (enabled=%d, theme=%d, hubVk=0x%X)",
+    g_log.Printf("Drift HUD v1.0 starting (enabled=%d, theme=%d, hubVk=0x%X)",
         (int)g_cfg.enabled, (int)g_cfg.theme, g_cfg.toggleStatsVk);
 
     g_records.Load(g_recordsPath);

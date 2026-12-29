@@ -193,7 +193,7 @@ inline HubActionResult DispatchHubClick(HubBtnId id, HubUiState& ui, Config& cfg
             break;
         case HubBtnId::TestSound:
             r.testSound = true;
-            flash(L"PLAYING FORZA CHIME PREVIEW");
+            flash(L"PLAYING CHIME PREVIEW");
             break;
         case HubBtnId::ResetSession:
             rec.ResetSession();
@@ -212,7 +212,7 @@ inline HubActionResult DispatchHubClick(HubBtnId id, HubUiState& ui, Config& cfg
             break;
         }
 
-        case HubBtnId::ThemeGold:    cfg.theme = HudTheme::FH6Gold;    r.configChanged = true; flash(L"THEME: FH6 GOLD"); break;
+        case HubBtnId::ThemeGold:    cfg.theme = HudTheme::FH6Gold;    r.configChanged = true; flash(L"THEME: GOLD"); break;
         case HubBtnId::ThemeCrimson: cfg.theme = HudTheme::FH6Crimson; r.configChanged = true; flash(L"THEME: CRIMSON TOUGE"); break;
         case HubBtnId::ThemeClean:   cfg.theme = HudTheme::FH6Clean;   r.configChanged = true; flash(L"THEME: CLEAN MINIMAL"); break;
 

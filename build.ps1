@@ -14,10 +14,10 @@ if (-not (Test-Path $Vcvars)) {
 }
 
 $SrcMain = Join-Path $Root "src\hd_main.cpp"
-$OutAsi  = Join-Path $DistDir "horizon_drift.asi"
-$OutToml = Join-Path $DistDir "horizon_drift.toml"
+$OutAsi  = Join-Path $DistDir "drift_hud.asi"
+$OutToml = Join-Path $DistDir "drift_hud.toml"
 
-Write-Host "[Horizon Drift] Compiling x64 C++20 .asi..." -ForegroundColor Cyan
+Write-Host "[Drift HUD] Compiling x64 C++20 .asi..." -ForegroundColor Cyan
 
 $cmd = "`"$Vcvars`" >nul && cl.exe /nologo /O2 /MT /std:c++20 /EHsc /W4 /wd4100 /wd4201 /DUNICODE /D_UNICODE /LD `"$SrcMain`" /Fo`"$ObjDir\\`" /Fe:`"$OutAsi`" /link /OPT:REF /OPT:ICF user32.lib psapi.lib d2d1.lib dwrite.lib windowscodecs.lib ole32.lib winmm.lib"
 cmd.exe /c $cmd
@@ -25,11 +25,11 @@ if ($LASTEXITCODE -ne 0) {
     throw "Compilation failed with exit code $LASTEXITCODE"
 }
 
-Copy-Item -Force (Join-Path $Root "horizon_drift.toml") $OutToml
+Copy-Item -Force (Join-Path $Root "drift_hud.toml") $OutToml
 
-Write-Host "[Horizon Drift] Built: $OutAsi" -ForegroundColor Green
+Write-Host "[Drift HUD] Built: $OutAsi" -ForegroundColor Green
 if (Test-Path $ModsDir) {
-    Copy-Item -Force $OutAsi  (Join-Path $ModsDir "horizon_drift.asi")
-    Copy-Item -Force $OutToml (Join-Path $ModsDir "horizon_drift.toml")
-    Write-Host "[Horizon Drift] Deployed to $ModsDir" -ForegroundColor Green
+    Copy-Item -Force $OutAsi  (Join-Path $ModsDir "drift_hud.asi")
+    Copy-Item -Force $OutToml (Join-Path $ModsDir "drift_hud.toml")
+    Write-Host "[Drift HUD] Deployed to $ModsDir" -ForegroundColor Green
 }

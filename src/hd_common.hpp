@@ -374,9 +374,9 @@ enum class HudTheme : int {
 
 inline const char* ThemeKeyName(HudTheme th) {
     switch (th) {
-        case HudTheme::FH6Crimson: return "fh6_crimson";
-        case HudTheme::FH6Clean:   return "fh6_clean";
-        default:                   return "fh6_gold";
+        case HudTheme::FH6Crimson: return "crimson";
+        case HudTheme::FH6Clean:   return "clean";
+        default:                   return "gold";
     }
 }
 
@@ -384,7 +384,7 @@ inline const wchar_t* ThemeDisplayName(HudTheme th) {
     switch (th) {
         case HudTheme::FH6Crimson: return L"CRIMSON TOUGE";
         case HudTheme::FH6Clean:   return L"CLEAN MINIMAL";
-        default:                   return L"FH6 GOLD";
+        default:                   return L"GOLD";
     }
 }
 
@@ -435,7 +435,7 @@ struct Config {
         enabled           = t.GetBool("enabled", enabled);
         debugLog          = t.GetBool("debug_log", debugLog);
 
-        std::string th    = ToLower(t.GetString("theme", "fh6_gold"));
+        std::string th    = ToLower(t.GetString("theme", "gold"));
         if (th == "fh6_crimson" || th == "crimson" || th == "japan" || th == "touge") {
             theme = HudTheme::FH6Crimson;
         } else if (th == "fh6_clean" || th == "clean" || th == "minimal") {
@@ -479,7 +479,7 @@ struct Config {
         char buf[4096];
         snprintf(buf, sizeof(buf),
             "# =============================================================================\n"
-            "# Horizon Drift v1.0 for GTA VI (Build 1.0.2.1 — VODKA / VISE / ViceHook)\n"
+            "# Drift HUD v1.0 for GTA VI (Build 1.0.2.1 — VODKA / VISE / ViceHook)\n"
             "# Author: Yuskay0\n"
             "# Tip: Most settings can be changed live in-game inside the F2 Hub!\n"
             "# =============================================================================\n\n"
@@ -487,7 +487,7 @@ struct Config {
             "enabled = %s\n"
             "debug_log = %s\n\n"
             "[visual]\n"
-            "# Themes: \"fh6_gold\", \"fh6_crimson\", \"fh6_clean\"\n"
+            "# Themes: \"gold\", \"crimson\", \"clean\"\n"
             "theme = \"%s\"\n"
             "hud_x = %.3f\n"
             "hud_y = %.3f\n"
@@ -566,7 +566,7 @@ static constexpr CareerRankDef kCareerRanks[kCareerRankCount] = {
     { L"IX",   L"D1 MASTER",          4000000LL  },
     { L"X",    L"DRIFT KING",         7500000LL  },
     { L"XI",   L"APEX PHANTOM",       14000000LL },
-    { L"XII",  L"HORIZON LEGEND",     25000000LL },
+    { L"XII",  L"DRIFT LEGEND",       25000000LL },
 };
 
 // ============================================================================
@@ -699,7 +699,7 @@ struct DriftRecords {
 
     std::string Serialize() const {
         std::ostringstream f;
-        f << "# Horizon Drift v3 - Career Records & Telemetry (auto-generated)\n";
+        f << "# Drift HUD - Career Records & Telemetry (auto-generated)\n";
         f << "best_chain = " << bestChain << "\n";
         f << "total_banked = " << totalBanked << "\n";
         f << "chains_banked = " << chainsBanked << "\n";

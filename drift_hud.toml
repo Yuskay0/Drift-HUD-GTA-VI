@@ -1,7 +1,7 @@
 # =============================================================================
-# Horizon Drift v1.0 for GTA VI (Build 1.0.2.1 — VODKA / VISE / ViceHook)
+# Drift HUD v1.0 for GTA VI (Build 1.0.2.1 — VODKA / VISE / ViceHook)
 # Author: Yuskay0
-# Place horizon_drift.asi and horizon_drift.toml in:
+# Place drift_hud.asi and drift_hud.toml in:
 #   C:\Users\parla\AppData\Local\VODKA\mods\
 #
 # Tip: Press F2 in-game to open the interactive Drift Hub — almost every
@@ -11,15 +11,15 @@
 [general]
 # Works out of the box immediately on launch (can also be toggled inside F2 -> Settings)
 enabled = true
-# Write diagnostic log to horizon_drift.log (keep false for normal play)
+# Write diagnostic log to drift_hud.log (keep false for normal play)
 debug_log = false
 
 [visual]
-# Visual theme preset (clean Forza Horizon 6 editorial style — zero neon):
-#   "fh6_gold"    - Championship Gold / White / Matte Charcoal (default)
-#   "fh6_crimson" - Japanese Touge Motorsport Vermilion-Red accent
-#   "fh6_clean"   - Minimalist Platinum-White & Matte Charcoal
-theme = "fh6_gold"
+# Visual theme preset:
+#   "gold"    - Gold / White / Matte Charcoal (default)
+#   "crimson" - Motorsport Vermilion-Red accent
+#   "clean"   - Minimalist Platinum-White & Matte Charcoal
+theme = "gold"
 
 # Normalized HUD position (0.50 = horizontally centered, 0.080 = upper center)
 hud_x = 0.500
@@ -44,20 +44,16 @@ max_angle_deg = 82.0
 # Seconds to chain corners before banking your active score
 grace_seconds = 3.2
 
-# Maximum skill multiplier (standard Forza Horizon cap = 5.0; up to 10.0)
+# Maximum skill multiplier (up to 10.0)
 max_multiplier = 5.0
 
-# Global points multiplier (1.0 = balanced Forza pacing)
+# Global points multiplier (1.0 = balanced pacing)
 score_multiplier = 1.00
 
 # Allow motorcycles & quadbikes to earn drift chains
 allow_bikes = true
 
-# Enable all 35+ pro drift & street tricks (Split the Gap, Drift Gap, Oncoming Drift,
-# Close Shave, 180° Drift, Long/Endless Slide, Untouchable, Sideways Air, Zero to Hero,
-# Feint Entry, Reverse Entry, Choku Dori, Clutch Kick, Brake Drift, Power Over,
-# Manji Chain, Figure Eight, Extreme Angle, Hyper Drift, Kiss the Wall, Door to Door,
-# Thread the Needle, J-Turn, Two Wheels, Double Donut, 360/720 Spin, Drift Landing, Burnout)
+# Enable all 35+ drift & street tricks
 enable_extra_skills = true
 
 # Burn & lose unbanked chain on heavy collisions (light wall grazes award WALL TAP / KISS THE WALL!)
@@ -66,7 +62,7 @@ crash_break_enabled = true
 crash_sensitivity = 1.00
 
 [audio]
-# Crisp, understated Forza Horizon-inspired glass UI chimes (zero external audio files)
+# Crisp, understated procedural glass UI chimes (zero external audio files)
 sound_enabled = true
 sound_volume = 0.22
 
