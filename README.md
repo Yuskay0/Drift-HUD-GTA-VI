@@ -3,11 +3,11 @@
 [![Build Drift HUD](https://github.com/Yuskay0/Drift-HUD-GTA-VI/actions/workflows/build.yml/badge.svg)](https://github.com/Yuskay0/Drift-HUD-GTA-VI/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![C++20](https://img.shields.io/badge/C%2B%2B20-x86__64--pc--windows--msvc-orange.svg)](src/hd_main.cpp)
-[![LibertyCity.net](https://img.shields.io/badge/LibertyCity.net-GTA%20VI%20Mods-2ea44f.svg)](https://libertycity.net/files/gta-6/251928-horizon-drift-drift-scoring-hud.html)
+[![LibertyCity.net](https://img.shields.io/badge/LibertyCity.net-GTA%20VI%20Mods-2ea44f.svg)](https://libertycity.net/files/gta-6/251928-drift-hud-drift-scoring-telemetry-hub.html)
 
 Drift scoring HUD and telemetry menu for **GTA VI (build 1.0.2.1 · VODKA / VISE / ViceHook)** with 35+ drift and street tricks, animated chain-burn fire effects, procedural UI sounds, 12 career ranks, and an interactive **`F2`** menu.
 
-> Also featured on **[LibertyCity.net](https://libertycity.net/files/gta-6/251928-horizon-drift-drift-scoring-hud.html)**. Author: **[Yuskay0](https://libertycity.net/user/Yuskay0/)**. Source code and the latest releases are always available here on GitHub.
+> Also featured on **[LibertyCity.net](https://libertycity.net/files/gta-6/251928-drift-hud-drift-scoring-telemetry-hub.html)**. Author: **[Yuskay0](https://libertycity.net/user/Yuskay0/)**. Source code and the latest releases are always available here on GitHub.
 
 ![Drift HUD In-Game](assets/ingame_drift.jpg)
 
@@ -35,7 +35,7 @@ Drift scoring HUD and telemetry menu for **GTA VI (build 1.0.2.1 · VODKA / VISE
 
 Мод на систему дрифта и HUD для **GTA VI (билд 1.0.2.1 · VODKA / VISE / ViceHook)** — счётчик очков и множителей, 35+ дрифт-трюков, анимация сгорания серии при аварии, мягкие звуки начисления, 12 рангов и интерактивное меню на **`F2`**.
 
-> Мод также опубликован на **[LibertyCity.net](https://libertycity.net/files/gta-6/251928-horizon-drift-drift-scoring-hud.html)**. Автор: **[Yuskay0](https://libertycity.net/user/Yuskay0/)**. Исходный код и свежие сборки всегда выходят здесь на GitHub.
+> Мод также опубликован на **[LibertyCity.net](https://libertycity.net/files/gta-6/251928-drift-hud-drift-scoring-telemetry-hub.html)**. Автор: **[Yuskay0](https://libertycity.net/user/Yuskay0/)**. Исходный код и свежие сборки всегда выходят здесь на GitHub.
 
 - **Не трогает физику и хэндлинг машин** — работает как на стоковых авто (включая Drift Setup), так и с любыми дрифт-модами.
 - **35+ дрифт-техник и уличных трюков** — разные виды входов, перекладки, касания стен, проход между двумя машинами, развороты, пончики и т.д.
