@@ -7,6 +7,8 @@
 
 **Horizon Drift** is a standalone, zero-stutter C++20 `.asi` mod for **Grand Theft Auto VI (Build 1.0.2.1 · VODKA / VISE / ViceHook)** that brings a **Forza Horizon 6–inspired** drift skill-chain scoring HUD, **35+ real-telemetry drift & street tricks**, volumetric fluid-fire chain-burn VFX, crisp procedural glass chimes, 12 career ranks, and a fully clickable **`F2` Drift Hub** right into Vice City.
 
+![Horizon Drift In-Game](assets/ingame_drift.jpg)
+
 ![Horizon Drift HUD Showcase](assets/hud_showcase.png)
 
 - **Zero handling overrides** — works seamlessly with stock GTA VI cars (including *Drift Setup* kits) and alongside any custom handling or camera mod.
@@ -34,7 +36,9 @@
 ### Interactive 4-Tab `F2` Drift Hub
 Press **`F2`** anytime to open the interactive overlay (mouse click + custom gold cursor, or keys `1–4` / `Esc`). GTA VI's camera movement and mouse clicks are cleanly isolated while the Hub is open.
 
-![Interactive F2 Drift Hub](assets/drift_hub.png)
+![Interactive F2 Drift Hub In-Game](assets/ingame_hub.jpg)
+
+![Interactive F2 Drift Hub All Tabs](assets/drift_hub.png)
 
 1. **Overview**: 12-Tier Career Rank progression (`I Street Rookie` → `XII Horizon Legend`), All-Time / Session / Career hero cards, Distance, Peak Telemetry, Consistency bar, and `SIGNATURE HIGHLIGHTS`.
 2. **Tricks (26)**: filterable encyclopaedia (`ALL / INITIATION / FLOW & ANGLE / PROX & STUNT`) with execution tips and lifetime counts.
