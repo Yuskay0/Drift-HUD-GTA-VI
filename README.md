@@ -3,9 +3,11 @@
 [![Build Horizon Drift](https://github.com/Yuskay0/Horizon-Drift-GTA-VI/actions/workflows/build.yml/badge.svg)](https://github.com/Yuskay0/Horizon-Drift-GTA-VI/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![C++20](https://img.shields.io/badge/C%2B%2B20-x86__64--pc--windows--msvc-orange.svg)](src/hd_main.cpp)
-[![Author](https://img.shields.io/badge/Author-Yuskay0-2ea44f.svg)](https://libertycity.net/user/Yuskay0/)
+[![LibertyCity.net](https://img.shields.io/badge/LibertyCity.net-GTA%20VI%20Mods-2ea44f.svg)](https://libertycity.net/files/gta-6/251928-horizon-drift-drift-scoring-hud.html)
 
 **Horizon Drift** is a standalone, zero-stutter C++20 `.asi` mod for **Grand Theft Auto VI (Build 1.0.2.1 · VODKA / VISE / ViceHook)** that brings a **Forza Horizon 6–inspired** drift skill-chain scoring HUD, **35+ real-telemetry drift & street tricks**, volumetric fluid-fire chain-burn VFX, crisp procedural glass chimes, 12 career ranks, and a fully clickable **`F2` Drift Hub** right into Vice City.
+
+> Also featured on **[LibertyCity.net](https://libertycity.net/files/gta-6/251928-horizon-drift-drift-scoring-hud.html)**. Author: **[Yuskay0](https://libertycity.net/user/Yuskay0/)**. Source code and the latest releases are always available here on GitHub.
 
 ![Horizon Drift In-Game](assets/ingame_drift.jpg)
 
@@ -59,6 +61,8 @@ Press **`F2`** anytime to open the interactive overlay (mouse click + custom gol
 ## Описание (RU)
 
 **Horizon Drift** — автономный, не вызывающий фризов C++20 `.asi` мод для **Grand Theft Auto VI (билд 1.0.2.1 · VODKA / VISE / ViceHook)**, добавляющий полноценную систему начисления очков дрифта с HUD в духе **Forza Horizon 6**, **35+ реальных дрифт-трюков**, кинематографичный объёмный огонь при сгорании цепочки, мягкие стеклянные звуки начисления, 12 карьерных рангов и интерактивный хаб на клавишу **`F2`**.
+
+> Мод также опубликован на **[LibertyCity.net](https://libertycity.net/files/gta-6/251928-horizon-drift-drift-scoring-hud.html)**. Автор: **[Yuskay0](https://libertycity.net/user/Yuskay0/)**. Исходный код и свежие сборки всегда выходят здесь на GitHub.
 
 - **Не трогает физику и handling машин** — идеально работает как на стоковых авто GTA VI (включая тюнинг *Drift Setup*), так и вместе с любыми дрифт-хэндлинг модами.
 - **35+ трюков по реальной телеметрии (26 отслеживаемых категорий)**: `SPLIT THE GAP` / `DRIFT GAP` (проход между двумя машинами одновременно), `REVERSE ENTRY`, `FEINT ENTRY`, `CLUTCH KICK`, `BRAKE DRIFT`, `POWER OVER`, `MANJI CHAIN`, `CHOKU DORI`, `FIGURE EIGHT`, `KISS THE WALL`, `DOOR TO DOOR`, `THREAD THE NEEDLE`, `ONCOMING DRIFT`, `CLOSE SHAVE`, `180° DRIFT`, `LONG SLIDE`, `ENDLESS DRIFT`, `360° / 720° SPIN`, `DONUT / DOUBLE DONUT`, `J-TURN`, `TWO WHEELS`, `SIDEWAYS AIR`, `UNTOUCHABLE` и др.
