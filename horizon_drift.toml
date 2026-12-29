@@ -1,0 +1,84 @@
+# =============================================================================
+# Horizon Drift v1.0 for GTA VI (Build 1.0.2.1 — VODKA / VISE / ViceHook)
+# Author: Yuskay0
+# Place horizon_drift.asi and horizon_drift.toml in:
+#   C:\Users\parla\AppData\Local\VODKA\mods\
+#
+# Tip: Press F2 in-game to open the interactive Drift Hub — almost every
+# visual, audio, and physics setting below can be clicked & saved live!
+# =============================================================================
+
+[general]
+# Works out of the box immediately on launch (can also be toggled inside F2 -> Settings)
+enabled = true
+# Write diagnostic log to horizon_drift.log (keep false for normal play)
+debug_log = false
+
+[visual]
+# Visual theme preset (clean Forza Horizon 6 editorial style — zero neon):
+#   "fh6_gold"    - Championship Gold / White / Matte Charcoal (default)
+#   "fh6_crimson" - Japanese Touge Motorsport Vermilion-Red accent
+#   "fh6_clean"   - Minimalist Platinum-White & Matte Charcoal
+theme = "fh6_gold"
+
+# Normalized HUD position (0.50 = horizontally centered, 0.080 = upper center)
+hud_x = 0.500
+hud_y = 0.080
+
+# HUD size multiplier (0.60 .. 1.60) and opacity (0.20 .. 1.00)
+hud_scale = 1.00
+hud_opacity = 1.00
+
+# Live HUD display elements (all toggleable live in F2 -> Settings)
+show_angle = true
+show_grade = true
+show_distance = true
+show_pb_badge = true
+
+[scoring]
+# Minimum speed (km/h) and slip angle (degrees) to enter a drift
+min_speed_kmh = 18.0
+min_angle_deg = 12.0
+max_angle_deg = 82.0
+
+# Seconds to chain corners before banking your active score
+grace_seconds = 3.2
+
+# Maximum skill multiplier (standard Forza Horizon cap = 5.0; up to 10.0)
+max_multiplier = 5.0
+
+# Global points multiplier (1.0 = balanced Forza pacing)
+score_multiplier = 1.00
+
+# Allow motorcycles & quadbikes to earn drift chains
+allow_bikes = true
+
+# Enable all 35+ pro drift & street tricks (Split the Gap, Drift Gap, Oncoming Drift,
+# Close Shave, 180° Drift, Long/Endless Slide, Untouchable, Sideways Air, Zero to Hero,
+# Feint Entry, Reverse Entry, Choku Dori, Clutch Kick, Brake Drift, Power Over,
+# Manji Chain, Figure Eight, Extreme Angle, Hyper Drift, Kiss the Wall, Door to Door,
+# Thread the Needle, J-Turn, Two Wheels, Double Donut, 360/720 Spin, Drift Landing, Burnout)
+enable_extra_skills = true
+
+# Burn & lose unbanked chain on heavy collisions (light wall grazes award WALL TAP / KISS THE WALL!)
+crash_break_enabled = true
+# Collision strictness: 0.65 = forgiving, 1.00 = balanced, 1.45 = strict
+crash_sensitivity = 1.00
+
+[audio]
+# Crisp, understated Forza Horizon-inspired glass UI chimes (zero external audio files)
+sound_enabled = true
+sound_volume = 0.22
+
+[rewards]
+# Optional GTA$ story-mode payout when banking a clean skill chain (off by default)
+cash_reward_enabled = false
+cash_per_1000_points = 10
+
+[hotkeys]
+# Never uses VODKA-reserved keys (F5-F8, F10) or menu keys (F4, Insert).
+# F2 opens the interactive Drift Hub (Stats, 26 Tracked Tricks Guide, 12 Ranks & Live Settings).
+# toggle_hud_key is "none" by default so nobody accidentally disables HUD — toggle it inside F2!
+toggle_stats_key = "F2"
+toggle_hud_key = "none"
+reload_config_key = "none"

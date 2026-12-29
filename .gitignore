@@ -1,0 +1,11 @@
+dist/
+build_obj/
+*.asi
+*.obj
+*.lib
+*.exp
+*.pdb
+*.log
+*.zip
+*.exe
+*.ini
